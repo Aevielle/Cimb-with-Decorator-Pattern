@@ -12,9 +12,11 @@ Benefits include the "Standard Savings Account" plus "with Insurance".
 
 
 ## UML Class Diagram
-<img width="1177" height="755" alt="image" src="https://github.com/user-attachments/assets/748a63d8-465a-47b8-ba63-889b592030d7" />
+
+## UML Class Diagram
 
 ```mermaid
+%%{init: {'theme': 'neutral'}}%%
 classDiagram
     class BankAccount {
         <<interface>>
