@@ -9,6 +9,8 @@ Benefits include the "Standard Savings Account" plus access to "GCash transfer".
 
 The UpSave account offers the highest interest rate of 4.0%.
 Benefits include the "Standard Savings Account" plus "with Insurance".
+
+## Output
 <img width="690" height="650" alt="image" src="https://github.com/user-attachments/assets/8367e736-0dc6-4e15-ab7c-5d22c9fcc2ed" />
 
 ## UML Class Diagram
